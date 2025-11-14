@@ -1,0 +1,15 @@
+streamlit
+pandas
+matplotlib
+seaborn
+vaderSentiment
+zstandard
+wordcloud
+nltk
+sumy
+chardet
+plotly
+scikit-learn
+flask
+flask-cors
+reportlab
